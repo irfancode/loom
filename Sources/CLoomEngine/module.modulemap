@@ -1,0 +1,5 @@
+module CLoomEngine {
+    umbrella header "CLoomEngine.h"
+    export *
+    link "loom_engine"
+}

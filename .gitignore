@@ -1,0 +1,38 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Swift
+.build/
+.build.*.apple/
+Packages/
+*.swiftmodule
+*.swiftdoc
+*.swiftinterface
+DerivedData/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.xcodeproj/project.xcworkspace/
+*.xcuserstate
+
+# Loom data (user content)
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Build artifacts
+dist/
+*.o
+*.a
+*.so
+*.dylib
